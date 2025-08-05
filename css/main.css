@@ -1,0 +1,45 @@
+table {
+    font-size: 14px;
+}
+
+.ui-ctl {
+    width: 100%;
+}
+
+.ui-ctl + .ui-ctl {
+    margin-left: 0;
+}
+
+.offcanvas.offcanvas-bottom {
+    height: max-content;
+}
+
+.result_text {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.offcanvas {
+    z-index: 999;
+}
+
+.offcanvas-backdrop {
+    z-index: 998;
+}
+
+.popup-window {
+    z-index: 999999 !important;
+}
+
+.container-fluid {
+    position: relative;
+}
+
+.table_overflow {
+    height: 50vh;
+    overflow: auto;
+}
+
+input:focus{
+    box-shadow: none !important;
+}
